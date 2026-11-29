@@ -18,4 +18,4 @@ An English-language inventory management system for Microsoft Excel. It tracks s
 3. Create your SKUs, record their opening balances by warehouse, then log daily transactions. Enter quantities as positive numbers and select the transaction type to determine the direction.
 4. Use **Daily Report**, **Stock Balances**, and **Dashboard** to review the results.
 
-The workbook is configured for 300 SKUs, 2,000 transactions, and 30 entries per settings list. The entry form VBA is available in [InventoryActions.bas](./src/InventoryActions.bas).
+The workbook is configured for 300 SKUs, 2,000 transactions, and 30 entries per settings list. The entry form VBA is available in [InventoryActions.bas](./InventoryActions.bas).
